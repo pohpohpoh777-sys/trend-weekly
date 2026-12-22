@@ -12,12 +12,18 @@ def main():
     q = json.load(open(QUEUE, encoding="utf-8"))
     now = datetime.now(timezone.utc)
     due = [p for p in q["posts"] if p.get("approved") and not p.get("posted_at") and datetime.fromisoformat(p["scheduled_at"]) <= now]
-    if not due:
+    dels = [x for x in q.get("delete", []) if not x.get("deleted_at")]
+    if not due and not dels:
         print("投稿する予定はありません"); return
     token = os.environ.get("THREADS_TOKEN")
     if not token:
         print("THREADS_TOKEN がありません"); sys.exit(1)
     changed = False
+    for x in dels:
+        req = urllib.request.Request(f"{API}/{x['post_id']}?access_token={urllib.parse.quote(token)}", method="DELETE")
+        with urllib.request.urlopen(req, timeout=60) as r:
+            print("deleted", x["post_id"], r.read()[:200])
+        x["deleted_at"] = now.isoformat(); changed = True
     for p in q["posts"]:
         if p.get("posted_at") or not p.get("approved"):
             continue
