@@ -27,6 +27,12 @@ def main():
         time.sleep(10)
         r = call("me/threads_publish", {"creation_id": c["id"], "access_token": token})
         p["posted_at"] = now.isoformat(); p["post_id"] = r.get("id"); changed = True
+        if p.get("reply") and r.get("id"):
+            time.sleep(30)
+            c2 = call("me/threads", {"media_type": "TEXT", "text": p["reply"], "reply_to_id": r["id"], "access_token": token})
+            time.sleep(10)
+            r2 = call("me/threads_publish", {"creation_id": c2["id"], "access_token": token})
+            p["reply_id"] = r2.get("id")
         print("posted", p["scheduled_at"])
         break  # 1回の起動で1本だけ
     if changed:
