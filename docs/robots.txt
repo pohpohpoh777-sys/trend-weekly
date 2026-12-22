@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pohpohpoh777-sys.github.io/trend-weekly/sitemap.xml
