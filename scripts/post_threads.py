@@ -9,11 +9,14 @@ def call(path, params):
     with urllib.request.urlopen(urllib.request.Request(f"{API}/{path}", data=data, method="POST"), timeout=60) as r:
         return json.load(r)
 def main():
+    q = json.load(open(QUEUE, encoding="utf-8"))
+    now = datetime.now(timezone.utc)
+    due = [p for p in q["posts"] if p.get("approved") and not p.get("posted_at") and datetime.fromisoformat(p["scheduled_at"]) <= now]
+    if not due:
+        print("投稿する予定はありません"); return
     token = os.environ.get("THREADS_TOKEN")
     if not token:
         print("THREADS_TOKEN がありません"); sys.exit(1)
-    q = json.load(open(QUEUE, encoding="utf-8"))
-    now = datetime.now(timezone.utc)
     changed = False
     for p in q["posts"]:
         if p.get("posted_at") or not p.get("approved"):
