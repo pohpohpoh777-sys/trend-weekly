@@ -29,8 +29,13 @@ def main():
             continue
         if datetime.fromisoformat(p["scheduled_at"]) > now:
             continue
-        c = call("me/threads", {"media_type": "TEXT", "text": p["text"], "access_token": token})
-        time.sleep(10)
+        params = {"media_type": "TEXT", "text": p["text"], "access_token": token}
+        if p.get("image_url"):
+            params.update({"media_type": "IMAGE", "image_url": p["image_url"]})
+        if p.get("topic_tag"):
+            params["topic_tag"] = p["topic_tag"]
+        c = call("me/threads", params)
+        time.sleep(30 if p.get("image_url") else 10)
         r = call("me/threads_publish", {"creation_id": c["id"], "access_token": token})
         p["posted_at"] = now.isoformat(); p["post_id"] = r.get("id"); changed = True
         if p.get("reply") and r.get("id"):

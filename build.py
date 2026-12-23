@@ -58,6 +58,7 @@ def main():
     open(os.path.join(OUT,"style.css"),"w").write(CSS)
     if os.path.exists(os.path.join(ROOT,"header.png")): shutil.copy(os.path.join(ROOT,"header.png"), OUT)
     open(os.path.join(OUT,".nojekyll"),"w").close()
+    if os.path.isdir(os.path.join(ROOT,"img")): shutil.copytree(os.path.join(ROOT,"img"), os.path.join(OUT,"img"))
     urls=[""]
     for iss in issues:
         p=f"issues/{iss['date']}.html"; urls.append(p)
