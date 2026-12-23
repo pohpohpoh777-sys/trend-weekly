@@ -74,7 +74,7 @@ def main():
 <p><a href="../{p}">第{iss['number']}号のほかの商品を見る</a></p>"""
             open(os.path.join(OUT,ip),"w").write(page(f"{it['name']}は日本で買える？日本未上陸の海外トレンド｜{SITE}", it["what"][:110], b, ip, 1))
     lst="".join(f'<li><a href="issues/{i["date"]}.html">第{i["number"]}号（{i["date"]}）{e(i["title"])}</a></li>' for i in issues)
-    home=f"""<h1>海外で伸びているのに、日本ではまだ買いにくい商品を毎週まとめています</h1><p>アメリカ、イギリス、韓国、中国で売れ始めた商品を集め、楽天とAmazonで「日本ではまだ買いにくいか」を確かめてから載せます。物販・EC・副業の商品探しにどうぞ。毎週金曜更新。</p>
+    home=f"""<h1>海外で伸びているのに、日本ではまだ買いにくい商品を毎週まとめています</h1><p>アメリカ、イギリス、韓国、中国で売れ始めた商品を集め、楽天とAmazonで「日本ではまだ買いにくいか」を確かめてから載せます。物販・EC・副業の商品探しにどうぞ。毎週土曜更新。</p>
 <h2>バックナンバー</h2><div class="card"><ul class="back">{lst}</ul></div>"""
     open(os.path.join(OUT,"index.html"),"w").write(page(SITE, "海外で伸びているのに日本ではまだ買いにくい商品を、毎週日本語でまとめる週報です。", home, "", 0))
     sm="".join(f"<url><loc>{BASE}/{u}</loc></url>" for u in urls)
