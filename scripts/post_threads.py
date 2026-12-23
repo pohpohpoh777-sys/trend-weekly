@@ -1,6 +1,6 @@
 """posts/queue.json の中で、予定時刻を過ぎていて未投稿のものをThreadsに投稿する。
 環境変数 THREADS_TOKEN が必要。投稿したものには posted_at と post_id を書き込む。"""
-import json, os, sys, time, urllib.parse, urllib.request
+import json, os, sys, time, urllib.error, urllib.parse, urllib.request
 from datetime import datetime, timezone
 API = "https://graph.threads.net/v1.0"
 QUEUE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "posts", "queue.json")
@@ -34,9 +34,18 @@ def main():
             params.update({"media_type": "IMAGE", "image_url": p["image_url"]})
         if p.get("topic_tag"):
             params["topic_tag"] = p["topic_tag"]
-        c = call("me/threads", params)
-        time.sleep(30 if p.get("image_url") else 10)
-        r = call("me/threads_publish", {"creation_id": c["id"], "access_token": token})
+        try:
+            c = call("me/threads", params)
+            time.sleep(30 if p.get("image_url") else 10)
+            r = call("me/threads_publish", {"creation_id": c["id"], "access_token": token})
+        except urllib.error.HTTPError as err:
+            if not p.get("image_url"):
+                raise
+            print("画像つきで失敗したので文字だけで投稿します", err)
+            params.pop("image_url"); params["media_type"] = "TEXT"; p["image_failed"] = True
+            c = call("me/threads", params)
+            time.sleep(10)
+            r = call("me/threads_publish", {"creation_id": c["id"], "access_token": token})
         p["posted_at"] = now.isoformat(); p["post_id"] = r.get("id"); changed = True
         if p.get("reply") and r.get("id"):
             time.sleep(30)
