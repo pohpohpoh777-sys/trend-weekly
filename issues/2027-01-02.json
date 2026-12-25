@@ -1,0 +1,152 @@
+{
+ "number": 2,
+ "date": "2027-01-02",
+ "title": "海外で伸びているのに、日本ではまだ買いにくい4つの商品",
+ "lead": "今週は、アメリカとイギリスのTikTok Shopの売れ筋、韓国のオリーブヤングとダイソーの順位、中国の話題の商品、Kickstarterの大型案件から約30件を拾いました。そのうえで、日本の楽天市場とAmazon.co.jpで売られているかを確かめました。「日本ではまだ買いにくい」と言えたのは4件だけです。海外で話題の商品の多くは、もうAmazon.co.jpに輸入品として並んでいました。それらは最後に短くまとめています。",
+ "method": "楽天市場は2026年12月24日に検索結果を直接見ました。Amazon.co.jpは検索エンジン経由で確かめています。見落としがある可能性はあります。売上の数字は、各集計サイトの推計です。",
+ "items": [
+  {
+   "slug": "yass-clean",
+   "name": "Yass Clean（ヤスクリーン）の布・ソファ用クリーニングフォーム",
+   "region": "イギリス",
+   "what": "布のソファやカーペットのしみを泡で落とす掃除用フォームです。ほかに洗濯物の香りづけ（セントブースター）も人気です。イギリスのグロスター発のブランドで、TikTok Shopで売ることを前提に2024年末に始まりました。",
+   "why": "ライブ配信で売る形がうまくいき、初回の配信で約12時間に7万ポンド超を売ったと報じられています。始めて8か月で30万箱以上を販売。12月12〜18日のTikTok Shopイギリス（家庭用品）では、このフォームが約3,700個売れて4位でした。アメリカでも販売を始めています。",
+   "price": "フォーム 約10ポンド",
+   "japan": "楽天・Amazon.co.jpとも、このブランドは見つかりませんでした。",
+   "note": "洗剤などの家庭用品は、成分によって日本の表示ルールに合わせる必要があります。ブランド名に強い言葉が入った商品もあるので、仕入れるなら商品名の確認が必要です。",
+   "sources": [
+    [
+     "TikTok Shopイギリス 家庭用品の売れ筋 12月12〜18日（TokConnect）",
+     "https://tokconnect.com/trends/products/best-sellers-uk/home/"
+    ],
+    [
+     "Yass Cleanの創業と売上（Retail Times）",
+     "https://retailtimes.co.uk/gloucester-local-turns-cleaning-brand-into-international-success-with-tiktok-shop/"
+    ]
+   ]
+  },
+  {
+   "slug": "fabulosa-winter-angel",
+   "name": "Fabulosa（ファビュローサ）のウィンターエンジェル 掃除セット",
+   "region": "イギリス",
+   "what": "多目的スプレー、洗濯用洗剤、布用の消臭スプレー、キッチン用・浴室用スプレーなど7点のセットです。「ウィンターエンジェル」は冬の限定の香りで、甘いフルーツのような香りと紹介されています。",
+   "why": "TikTok Shopイギリスの急上昇ランキングで3位（12月23日時点）、累計で約19.7万セットが売れています。安い値段でまとめ買いできるセットが、ギフトや年末の大掃除用に伸びていると見ています。",
+   "price": "1セット 約10〜11ポンド",
+   "japan": "楽天・Amazon.co.jpとも、このブランドは見つかりませんでした（名前の似たアメリカの「Fabuloso」は日本でも売られています）。",
+   "note": "液体の洗剤は送料が高くつきます。日本で売るなら、まず小さいサイズで反応を見るのが無難です。",
+   "sources": [
+    [
+     "TikTok Shopイギリス 急上昇の商品（SoldTrack）",
+     "https://soldtrack.io/uk/top/trending"
+    ],
+    [
+     "セットの中身と値段（Fab Finds）",
+     "https://fabfinds.co.uk/products/fabulosa-winter-angel-cleaning-bundle"
+    ]
+   ]
+  },
+  {
+   "slug": "flipper-one",
+   "name": "Flipper One（フリッパー・ワン）",
+   "region": "Kickstarter",
+   "what": "ポケットに入る、Linuxで動く小さなコンピューターです。ネットワークの確認や検証に使う道具で、有線LANの差し込み口2つとWi-Fiを備えます。作ったのは、日本でも知られる「Flipper Zero」の会社です。",
+   "why": "11月17日に始まったKickstarterで、目標30万ドルに対し、2日で1,200万ドル超（2.2万人超）を集めました。12月17日に終了しています。",
+   "price": "399ドル（拡張モジュールは別売）",
+   "japan": "まだ発売前で、出荷は2027年7月の予定です。発送先の国の一覧に日本は入っていません。",
+   "note": "無線機器を日本で使うには技適（電波法の認証）が必要です。日本向けに出るまでは、情報として追いかける商品です。",
+   "sources": [
+    [
+     "Flipper Oneの概要と集めた額（Circuit Digest）",
+     "https://circuitdigest.com/news/flipper-one-passes-12-million-on-kickstarter-as-a-399-pocket-linux-computer-for-networks"
+    ],
+    [
+     "2026年の大型クラウドファンディング（Samit Patel）",
+     "https://samitpatel.net/biggest-kickstarter-campaigns-2026/"
+    ]
+   ]
+  },
+  {
+   "slug": "natura-interface-ring",
+   "name": "Natura（ナトゥーラ）のInterface スマートリング",
+   "region": "Kickstarter",
+   "what": "指輪を押して話しかけると、ChatGPTやClaudeなどのAIにメモや作業を頼めるスマートリングです。心拍や睡眠などの健康記録もとれます。",
+   "why": "クラウドファンディングで目標2万ドルに対し、約118万ドル（約6,400人）を集めました。12月20日に終了しています。指に着けるAIとして、海外の技術系メディアで多く取り上げられています。",
+   "price": "記事によって違い、99〜199ドル（月9ドルの利用料がかかると報じられています）",
+   "japan": "楽天・Amazon.co.jpとも見つかりませんでした。出荷は12月〜1月の予定と報じられています。",
+   "note": "日本で使うには技適が必要です。月額の利用料がかかる商品は、日本の利用者には説明が要ります。",
+   "sources": [
+    [
+     "Interfaceリングの機能と値段（TechCrunch）",
+     "https://techcrunch.com/2026/10/08/naturas-smart-ring-puts-ai-agents-on-your-finger/"
+    ],
+    [
+     "集めた額と終了日（Totally The Bomb）",
+     "https://totallythebomb.com/kickstarter-ai-gadgets-december-2026/"
+    ]
+   ]
+  }
+ ],
+ "skipped": [
+  [
+   "Grabie 消せるゲルペンセット",
+   "アメリカTikTokで1日約200セット。Amazon.co.jpで輸入品が販売中。"
+  ],
+  [
+   "Kitsch サテン枕カバー（子ネコ柄）",
+   "アメリカで新作が30日で約1.7万枚。ブランドはAmazon.co.jpで販売中。"
+  ],
+  [
+   "Makeup by Mario",
+   "アメリカで新作アイシャドウが好調。ブランドはAmazon.co.jpで販売中。"
+  ],
+  [
+   "Kollide 磁石の対戦ゲーム",
+   "アメリカで累計約14万個。楽天で販売中。"
+  ],
+  [
+   "Tub Works お風呂のおもちゃ",
+   "アメリカで累計約10.8万個。ブランドはAmazon.co.jpで販売中。"
+  ],
+  [
+   "Chemist at Play ボディケア",
+   "アメリカで売れ筋上位。Amazon.co.jpで販売中。"
+  ],
+  [
+   "Bogg Bag、Hismile",
+   "アメリカで売れ筋上位。どちらもAmazon.co.jpで販売中。"
+  ],
+  [
+   "Clicks パワーキーボード",
+   "スマホに付けるキーボード。Amazon.co.jpで販売中。"
+  ],
+  [
+   "Dr.Reju-All PDRN リップセラム",
+   "イギリスTikTokで約14万本。楽天で販売中。"
+  ],
+  [
+   "BellaVita ハニーウード（香水）",
+   "イギリスTikTokで約14万本。楽天にセット品あり。"
+  ],
+  [
+   "韓国ダイソーのマミケア 海ぶどうパック、ボンセプト ビタC",
+   "韓国ダイソーの上位。どちらも楽天で販売中。"
+  ],
+  [
+   "中国の「脆皮捏捏」（パリパリのスクイーズ）",
+   "関連動画の再生82.5億回。楽天に似た商品が400件以上。"
+  ],
+  [
+   "プロジェクター式のシューティングゲーム",
+   "アメリカで新作が好調。楽天に似た商品多数。"
+  ],
+  [
+   "TOKIT Omni Cook（調理家電）",
+   "クラウドファンディングで話題。Amazon.co.jpで販売中。"
+  ]
+ ],
+ "learned": [
+  "今週は、アメリカで売れている商品の多くが、すでにAmazon.co.jpに輸入品として並んでいました。アメリカのTikTokで売れているだけでは「日本未上陸」とは言えません。",
+  "イギリスのTikTok Shop発のブランド（Yass Clean、Fabulosa）は、まだ日本にほとんど入っていませんでした。次号もイギリスを優先して調べます。",
+  "中国で話題の商品は、似た商品がすぐに楽天に並んでいました。中国はブランド名の付いた商品にしぼって探します。"
+ ]
+}
