@@ -1,7 +1,7 @@
 name: Threads投稿
 on:
   schedule:
-    - cron: "17 * * * *"
+    - cron: "7,37 * * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -12,16 +12,9 @@ concurrency: threads-post
 jobs:
   post:
     runs-on: ubuntu-latest
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
-      - run: python3 scripts/post_threads.py
+      - run: python3 scripts/loop.py
         env:
           THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
-      - name: 投稿済みの記録を保存
-        run: |
-          if ! git diff --quiet posts/queue.json; then
-            git config user.name "github-actions[bot]"
-            git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-            git commit -am "Threads投稿の記録"
-            git push
-          fi
