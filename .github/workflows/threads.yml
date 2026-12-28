@@ -8,6 +8,7 @@ on:
     paths: [posts/queue.json]
 permissions:
   contents: write
+  actions: write
 concurrency: threads-post
 jobs:
   post:
@@ -15,6 +16,9 @@ jobs:
     timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - run: python3 scripts/loop.py
         env:
           THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
