@@ -43,8 +43,16 @@ def pending():
     sh("git", "pull", "--rebase", "-q", "origin", "main")
     q = json.load(open(post_threads.QUEUE, encoding="utf-8"))
     return sorted(datetime.fromisoformat(p["scheduled_at"]) for p in q["posts"] if p.get("approved") and not p.get("posted_at"))
+def sync():
+    """起動時の古い状態のまま投稿しないよう、毎回GitHub側の最新の記録に合わせる。
+    （待たされた起動は、起動したときの古いコミットで始まるため、二重投稿の原因になった）"""
+    for _ in range(3):
+        if sh("git", "fetch", "-q", "origin", "main").returncode == 0:
+            sh("git", "reset", "-q", "--hard", "FETCH_HEAD"); return
+        time.sleep(10)
+    print("最新の記録を取れないので、投稿せずに終わります"); sys.exit(1)
 while True:
-    post_threads.main(); save()
+    sync(); post_threads.main(); save()
     times = pending()
     if not times:
         print("予定はもうありません"); break
