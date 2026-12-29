@@ -33,6 +33,7 @@ dt{font-weight:700;margin-top:.7em}dd{margin:0}
 ul.src{padding-left:1.2em;margin:.3em 0 0}
 .back li{margin:.4em 0}
 footer{background:var(--grad);color:#fff;text-align:center;font-size:.85em;padding:28px 16px}
+img.pic{display:block;width:100%;max-width:520px;height:auto;border-radius:12px;margin:10px 0 4px}
 footer b{font-family:'Dela Gothic One',sans-serif;font-weight:400;color:var(--yel);-webkit-text-stroke:3px var(--navy);paint-order:stroke fill;font-size:1.3em}"""
 def page(title, desc, body, path, depth):
     r = "../" * depth
@@ -47,8 +48,9 @@ def page(title, desc, body, path, depth):
 def item_block(it, r, link=True):
     src = "".join(f'<li><a href="{e(u)}" rel="nofollow noopener" target="_blank">{e(n)}</a></li>' for n,u in it["sources"])
     note = f"<dt>注意点</dt><dd>{e(it['note'])}</dd>" if it["note"] else ""
+    pic = f'<img class="pic" src="{r}img/{e(it["image"])}" alt="{e(it["name"])}のイメージ（AI生成）" width="1080" height="1080" loading="lazy">' if it.get("image") else ""
     name = f'<a href="{r}items/{it["slug"]}.html">{e(it["name"])}</a>' if link else e(it["name"])
-    return f"""<div class="card"><span class="tag">{e(it['region'])}</span><h3>{name}</h3><dl>
+    return f"""<div class="card"><span class="tag">{e(it['region'])}</span><h3>{name}</h3>{pic}<dl>
 <dt>何か</dt><dd>{e(it['what'])}</dd><dt>伸びている理由</dt><dd>{e(it['why'])}</dd><dt>海外の価格</dt><dd>{e(it['price'])}</dd>
 <dt>日本での状況</dt><dd>{e(it['japan'])}</dd>{note}</dl><p class="muted">出典</p><ul class="muted src">{src}</ul></div>"""
 def main():

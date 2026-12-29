@@ -24,4 +24,5 @@ dt{font-weight:700;margin-top:.7em}dd{margin:0}
 ul.src{padding-left:1.2em;margin:.3em 0 0}
 .back li{margin:.4em 0}
 footer{background:var(--grad);color:#fff;text-align:center;font-size:.85em;padding:28px 16px}
+img.pic{display:block;width:100%;max-width:520px;height:auto;border-radius:12px;margin:10px 0 4px}
 footer b{font-family:'Dela Gothic One',sans-serif;font-weight:400;color:var(--yel);-webkit-text-stroke:3px var(--navy);paint-order:stroke fill;font-size:1.3em}
