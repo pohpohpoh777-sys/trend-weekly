@@ -1,0 +1,13 @@
+name: Threads数字
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/insights.py
+        env:
+          THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
