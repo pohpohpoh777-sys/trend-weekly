@@ -349,6 +349,77 @@
       "topic_tag": "海外トレンド",
       "approved": true,
       "image_url": "https://pohpohpoh777-sys.github.io/trend-weekly/img/jp-projector.png"
+    },
+    {
+      "scheduled_at": "2027-01-06T07:15:00+09:00",
+      "text": "ソファにこぼしたコーヒーのしみ、あきらめている人へ。\n\nイギリスで、泡で浮かせて落とす布用のクリーナーが、初回の生配信だけで7万ポンド超売れました。Yass Cleanというブランドです。\n\n日本の楽天とAmazonでは、まだ見つかりませんでした。\n\nソファのしみ、どうやって落としていますか？",
+      "topic_tag": "海外トレンド",
+      "approved": true,
+      "image_url": "https://pohpohpoh777-sys.github.io/trend-weekly/img/yass-clean.png",
+      "reply": "詳しくはこちら\nhttps://pohpohpoh777-sys.github.io/trend-weekly/items/yass-clean.html"
+    },
+    {
+      "scheduled_at": "2027-01-06T12:15:00+09:00",
+      "text": "冬の乾燥で、唇がガサガサになる人へ。\n\nイギリスのTikTokで約14万本売れたリップ美容液、Dr.Reju-All。実は楽天でもう買えます。\n\nリップ、毎日塗る派ですか？",
+      "topic_tag": "海外トレンド",
+      "approved": false,
+      "image_url": "https://pohpohpoh777-sys.github.io/trend-weekly/img/jp-drreju.png",
+      "note": "楽天リンク待ち（リンクができたら reply に「PR 楽天で見る →」とリンクを入れて approved を true にする）"
+    },
+    {
+      "scheduled_at": "2027-01-06T20:15:00+09:00",
+      "text": "日本でまだ買えない「話しかける指輪」、クラウドファンディングで約118万ドル集まった。\n\n指輪を押して話すと、AIにメモや用事を頼めます。月額の利用料がかかると報じられています。\n\nスマホを出さずにAIに頼めるなら、何を頼みたいですか？",
+      "topic_tag": "海外トレンド",
+      "approved": true,
+      "image_url": "https://pohpohpoh777-sys.github.io/trend-weekly/img/natura-ring.png",
+      "reply": "詳しくはこちら\nhttps://pohpohpoh777-sys.github.io/trend-weekly/items/natura-interface-ring.html"
+    },
+    {
+      "scheduled_at": "2027-01-07T07:15:00+09:00",
+      "text": "掃除用品を買うたびに、種類がバラバラに増えていく人へ。\n\nイギリスでは、スプレーや洗濯用洗剤など7点を約10ポンドでまとめたセットが、約19.7万セット売れています。Fabulosaの冬限定の香りです。\n\n日本ではまだ売られていません。\n\n掃除用品、まとめて買う派ですか？",
+      "topic_tag": "海外トレンド",
+      "approved": true,
+      "image_url": "https://pohpohpoh777-sys.github.io/trend-weekly/img/fabulosa.png",
+      "reply": "詳しくはこちら\nhttps://pohpohpoh777-sys.github.io/trend-weekly/items/fabulosa-winter-angel.html"
+    },
+    {
+      "scheduled_at": "2027-01-07T12:15:00+09:00",
+      "text": "冬になると、肌のくすみが気になる人へ。\n\n韓国ダイソーで売れ筋上位のビタミンC美容液、ボンセプト。日本の楽天でも「韓国ダイソー」の商品として買えます。\n\nスキンケア、プチプラで試す派ですか？",
+      "topic_tag": "海外トレンド",
+      "approved": false,
+      "image_url": "https://pohpohpoh777-sys.github.io/trend-weekly/img/jp-daiso.png",
+      "note": "楽天リンク待ち（リンクができたら reply に「PR 楽天で見る →」とリンクを入れて approved を true にする）"
+    },
+    {
+      "scheduled_at": "2027-01-07T20:15:00+09:00",
+      "text": "日本でまだ買えない手のひらサイズのPC、2日で1,200万ドル集まった。\n\nLANの差し込み口が2つあるLinuxのコンピューターです。出荷は7月の予定で、日本は発送先に入っていません。\n\nガジェットのクラファン、支援したことありますか？",
+      "topic_tag": "海外トレンド",
+      "approved": true,
+      "image_url": "https://pohpohpoh777-sys.github.io/trend-weekly/img/flipper-one.png",
+      "reply": "詳しくはこちら\nhttps://pohpohpoh777-sys.github.io/trend-weekly/items/flipper-one.html"
+    },
+    {
+      "scheduled_at": "2027-01-08T07:15:00+09:00",
+      "text": "書き間違いで、ノートが汚くなるのが嫌な人へ。\n\nアメリカのTikTokで1日約200セット売れている、Grabieの消せるゲルペン。色が多いのが人気です。Amazonでは輸入品が買えます。\n\nペンは何色持ち歩いていますか？",
+      "topic_tag": "海外トレンド",
+      "approved": true,
+      "image_url": "https://pohpohpoh777-sys.github.io/trend-weekly/img/jp-grabie.png"
+    },
+    {
+      "scheduled_at": "2027-01-08T12:15:00+09:00",
+      "text": "乾燥する冬、シートマスクで手軽に保湿したい人へ。\n\n韓国ダイソーで売れ筋上位のマミケア 海ぶどうパック。日本の楽天でも買えます。\n\nシートマスク、週に何回使いますか？",
+      "topic_tag": "海外トレンド",
+      "approved": false,
+      "image_url": "https://pohpohpoh777-sys.github.io/trend-weekly/img/jp-daiso.png",
+      "note": "楽天リンク待ち（リンクができたら reply に「PR 楽天で見る →」とリンクを入れて approved を true にする）"
+    },
+    {
+      "scheduled_at": "2027-01-08T20:15:00+09:00",
+      "text": "日本でまだ買えない4つ、1つだけ買えるならどれ？\n\n1. ソファのしみを泡で落とすフォーム\n2. 冬限定の掃除7点セット\n3. 手のひらサイズのPC\n4. 話しかける指輪\n\n番号で教えてください。",
+      "topic_tag": "海外トレンド",
+      "approved": true,
+      "image_url": "https://pohpohpoh777-sys.github.io/trend-weekly/img/issue2.png",
+      "reply": "詳しくはこちら\nhttps://pohpohpoh777-sys.github.io/trend-weekly/issues/2027-01-02.html"
     }
   ]
 }
